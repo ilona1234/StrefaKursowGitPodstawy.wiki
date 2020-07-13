@@ -1,3 +1,5 @@
 ### Welcome to the StrefaKursowGitPodstawy wiki!
 
-`iiii`
+```C#
+int x = 1;
+```
